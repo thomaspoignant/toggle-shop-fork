@@ -1,0 +1,28 @@
+offer-free-shipping:
+  description: "Add free shipping to the UI."
+  variations:
+    on: true
+    off: false
+  defaultRule:
+    variation: on
+
+sticky-header:
+  description: "Make the header stay at the top of the page while scrolling."
+  variations:
+    on: true
+    off: false
+  targeting:
+    - query: size eq "sm"
+      variation: off
+  defaultRule:
+    variation: off
+
+product-price-raise:
+  description: "Percentage of raise the price of the product."
+  variations:
+    no-raise: 0
+    small-raise: 20
+    medium-raise: 50
+    large-raise: 70
+  defaultRule:
+    variation: large-raise

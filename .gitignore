@@ -1,0 +1,43 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/frontend-next/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# testing
+/frontend-next/coverage
+/frontend-next/ctrf
+
+# next.js
+/frontend-next/.next/
+/frontend-next/out/
+
+# production
+/frontend-next/build
+
+# misc
+.DS_Store
+*.pem
+
+# go build output
+/backend-go/bin/
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+.yalc/
+yalc.lock
